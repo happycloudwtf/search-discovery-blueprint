@@ -1,6 +1,6 @@
 ---
 name: search-discovery-blueprint
-description: Navigate repository code and documentation to locate sources of truth and assess change impact. Use when asking where behavior is defined, which docs or contracts are authoritative, what generates an artifact, who owns a change, or what depends on a symbol, route, setting, schema, or public interface. Scope is authorized repository navigation and maintenance, not product search, web SEO, or offensive cyber work.
+description: Navigate repository code and documentation to locate sources of truth and assess change impact. Use when asking where behavior is defined, which docs or contracts are authoritative, what generates an artifact, who owns a change, or what depends on a symbol, route, setting, schema, or public interface. This is authorized repository investigation, not product search or web SEO; use architecture guidance for decisions about new structural boundaries.
 license: MIT
 ---
 
